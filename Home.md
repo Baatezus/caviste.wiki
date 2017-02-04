@@ -1,7 +1,7 @@
 [Home](Home) | 
 [Installation](Installation) | 
 [Utilisation](Utilisation) | 
-[Développement](Développement) | 
+[Développement](Développement)
 # API Caviste
 
 L'application "Caviste" est un web service qui permet à un utilisateur d'accéder et de gérer son cellier en ligne.
