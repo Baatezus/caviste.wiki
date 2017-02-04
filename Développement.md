@@ -4,9 +4,8 @@
 [Développement](Développement)
 #Développement
 
-## un truc 
+## Structure des fichiers
 
-### Structure des fichiers
 L'API est développé à partir de seulement 3 fichiers:
 * Le squelette de la page au format HTLM
 * Un feuille de style CSSs
