@@ -15,7 +15,7 @@ Le formulaire principal de la page à plusieurs fonctions:
 
 ##  Actions possibles 
 Listes des actions de l'interface: 
-* Champ de recherche et bouton "Search": Lance une recherche de vins sur un terme.
+* Champ de recherche et bouton _search_: Lance une recherche de vins sur un terme.
 * Champs du formulaire d'édition du vin: Affiche les données d'un vin ou les récupère pour l'ajouter/ le mettre à jour.
 * Bouton _save_: valide le formulaire et sauvegarde / modifie le vin affiché.
 * Bouton _delete_: Efface le vin sélectionné.
