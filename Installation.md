@@ -5,4 +5,4 @@
 
 # Instruction d'installations
 
-De part sa structure, l'installation ne nécessite que le téléchargement et la décompression des fichiers dans l'emplacement souhaité.
+De part sa structure simple, l'installation ne nécessite que le téléchargement et la décompression des fichiers dans l'emplacement souhaité.
