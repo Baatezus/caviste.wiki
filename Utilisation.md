@@ -8,7 +8,7 @@
 Le formulaire de recherche permet de récupérer et afficher une liste de vins à partir d'un terme pour peu qu'il existe une correspondance entre le terme et le nom du vin.
 
 ##  Formulaire d'édition 
-Le formulaire principal de la page à plusieurs fonction: 
+Le formulaire principal de la page à plusieurs fonctions: 
 * La consultation des données d'un vin .
 * La création et l'ajout d'un nouveau vin au cellier.
 * La modification d'un vin.
