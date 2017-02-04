@@ -2,20 +2,18 @@
 [Installation](Installation) | 
 [Utilisation](Utilisation) | 
 [Développement](Développement)
-#Utilisation
+# Fonctionnalités
 
-## Fonctionnalités
-
-### Formulaire de recherche
+## Formulaire de recherche
 Le formulaire de recherche permet de récupérer et afficher une liste de vins à partir d'un terme pour peu qu'il existe une correspondance entre le terme et le nom du vin.
 
-### Formulaire d'édition 
+##  Formulaire d'édition 
 Le formulaire principal de la page à plusieurs fonction: 
 * La consultation des données d'un vin .
 * La création et l'ajout d'un nouveau vin au cellier.
 * La modification d'un vin.
 
-### Actions possibles 
+##  Actions possibles 
 Listes des actions de l'interface: 
 * Champ de recherche et bouton "Search": Lance une recherche de vins sur un terme.
 * Champs du formulaire d'édition du vin: Affiche les données d'un vin ou les récupère pour l'ajouter/ le mettre à jour.
