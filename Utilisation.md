@@ -19,4 +19,4 @@ Listes des actions de l'interface:
 * Champs du formulaire d'édition du vin: Affiche les données d'un vin ou les récupère pour l'ajouter/ le mettre à jour.
 * Bouton _save_: valide le formulaire et sauvegarde / modifie le vin affiché.
 * Bouton _delete_: Efface le vin sélectionné.
-* Bouton : Vide le formulaire d'édition.
+* Bouton _new wine_: Vide le formulaire d'édition.
