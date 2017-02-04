@@ -16,4 +16,7 @@ Les fonctionnalité sont développées en JavaScript.
 Les ressources extérieures sont récupérées via des requêtes AJAX.
 
 ## Dépendances
-L'API est un 
+le site client MonCellier, accessible sur moncellier.localhost/index.htm, consomme le service web de Caviste.
+
+L'application utilise jQuery et Bootstraap intégrés tout deux via _cdn_, et dépendent donc des serveurs dédiés à ces services.
+
