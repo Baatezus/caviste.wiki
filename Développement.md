@@ -1,6 +1,6 @@
-[Home](Home)
-[Installation](Installation)
-[Utilisation](Utilisation)
+[Home](Home) | 
+[Installation](Installation) | 
+[Utilisation](Utilisation) | 
 [Développement](Développement)
 #Développement
 
