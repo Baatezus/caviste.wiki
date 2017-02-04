@@ -1,4 +1,4 @@
-[Home](Home)
-[Installation](Installation)
-[Utilisation](Utilisation)
-[Développement](Développement)
+[Home](Home) | 
+[Installation](Installation) | 
+[Utilisation](Utilisation) | 
+[Développement](Développement) | 
